@@ -1,0 +1,59 @@
+{
+    "project": "UPI SENTINEL AI",
+    "version": "1.0",
+    "report_type": "Model Evaluation Report",
+    "dataset": {
+        "name": "PaySim Synthetic Mobile Money Dataset",
+        "total_transactions": 6362620,
+        "genuine_transactions": 6354407,
+        "fraud_transactions": 8213,
+        "data_type": "Synthetic",
+        "real_upi_data": false
+    },
+    "model": {
+        "algorithm": "SGDClassifier",
+        "loss": "Logistic Loss",
+        "training_method": "Incremental partial_fit",
+        "training_records": 6082007,
+        "validation_records": 191147,
+        "test_records": 89466,
+        "input_features": [
+            "step",
+            "type",
+            "amount",
+            "oldbalanceOrg",
+            "newbalanceOrig",
+            "oldbalanceDest",
+            "newbalanceDest"
+        ]
+    },
+    "threshold": {
+        "value": 0.8893218011852105,
+        "selection_method": "Best F1 on validation dataset"
+    },
+    "test_metrics": {
+        "precision": 0.7579051383399209,
+        "recall": 0.6126198083067093,
+        "f1_score": 0.6775618374558304,
+        "pr_auc": 0.686919548368382,
+        "roc_auc": 0.9636235049517615
+    },
+    "test_confusion_matrix": {
+        "true_negative": 87969,
+        "false_positive": 245,
+        "false_negative": 485,
+        "true_positive": 767
+    },
+    "pbde": {
+        "status": "History insufficient in current dataset",
+        "minimum_history_required": 5,
+        "behavior_scores_generated": false
+    },
+    "limitations": [
+        "PaySim is synthetic data, not real UPI transaction data.",
+        "Personal Behaviour Deviation Engine could not be validated because sufficient user history was unavailable.",
+        "The test fraud rate differs from the training fraud rate.",
+        "Fraud scores are model scores and are not calibrated real-world probabilities.",
+        "The model requires further testing on real-world, representative transaction data before production use."
+    ]
+}

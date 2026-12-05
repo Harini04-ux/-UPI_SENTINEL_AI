@@ -1,0 +1,49 @@
+UPI SENTINEL AI
+MODEL EVALUATION REPORT
+========================================
+
+1. DATASET
+Dataset: PaySim Synthetic Mobile Money Dataset
+Total Transactions: 6,362,620
+Genuine Transactions: 6,354,407
+Fraud Transactions: 8,213
+Data Type: Synthetic
+
+2. MODEL
+Algorithm: SGDClassifier (Logistic Loss)
+Training Method: Incremental partial_fit
+Training Records: 6,082,007
+Validation Records: 191,147
+Test Records: 89,466
+
+3. SELECTED THRESHOLD
+Threshold: 0.8893218012
+Selection: Best F1 on validation dataset
+
+4. FINAL TEST PERFORMANCE
+Precision: 0.7579
+Recall: 0.6126
+F1 Score: 0.6776
+PR-AUC: 0.6869
+ROC-AUC: 0.9636
+
+5. CONFUSION MATRIX COUNTS
+True Negative: 87969
+False Positive: 245
+False Negative: 485
+True Positive: 767
+
+6. PBDE STATUS
+Minimum History Required: 5
+Status: INSUFFICIENT HISTORY
+Behaviour Scores Generated: No
+
+7. LIMITATIONS
+- PaySim is synthetic data, not real UPI transaction data.
+- Sufficient personal history was unavailable to validate PBDE.
+- Fraud distribution differs across chronological splits.
+- Model scores are not calibrated real-world probabilities.
+- Real-world validation is required before production deployment.
+
+========================================
+END OF REPORT

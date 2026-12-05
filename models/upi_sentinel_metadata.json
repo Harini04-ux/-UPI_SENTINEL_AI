@@ -1,0 +1,55 @@
+{
+    "project_name": "UPI SENTINEL AI",
+    "model_version": "1.0",
+    "dataset": "PaySim Synthetic Mobile Money Dataset",
+    "model_algorithm": "SGDClassifier - Logistic Loss",
+    "feature_columns": [
+        "step",
+        "type",
+        "amount",
+        "oldbalanceOrg",
+        "newbalanceOrig",
+        "oldbalanceDest",
+        "newbalanceDest"
+    ],
+    "categorical_features": [
+        "type"
+    ],
+    "numerical_features": [
+        "step",
+        "amount",
+        "oldbalanceOrg",
+        "newbalanceOrig",
+        "oldbalanceDest",
+        "newbalanceDest"
+    ],
+    "fraud_threshold": 0.8893218011852105,
+    "threshold_selection": "Best F1 on validation data",
+    "validation_metrics": {
+        "precision": 0.6928499496475328,
+        "recall": 0.5830508474576271,
+        "f1_score": 0.6332259549010585,
+        "pr_auc": 0.6410521516799434,
+        "roc_auc": 0.9692282995092903
+    },
+    "test_metrics": {
+        "precision": 0.7579051383399209,
+        "recall": 0.6126198083067093,
+        "f1_score": 0.6775618374558304,
+        "pr_auc": 0.686919548368382,
+        "roc_auc": 0.9636235049517615
+    },
+    "test_confusion_matrix": [
+        [
+            87969,
+            245
+        ],
+        [
+            485,
+            767
+        ]
+    ],
+    "training_records": 6082007,
+    "validation_records": 191147,
+    "test_records": 89466
+}

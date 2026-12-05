@@ -1,0 +1,39 @@
+{
+    "project": "UPI SENTINEL AI",
+    "step": "90",
+    "validation_date": "2026-12-04T20:37:43.617321",
+    "tests": {
+        "syntax_validation": "PASSED",
+        "negative_amount_validation": "PASSED",
+        "positive_amount_validation": "PASSED",
+        "original_fraud_regression": "PASSED",
+        "alternate_fraud_scenario": "BELOW_THRESHOLD",
+        "invalid_transaction_type_validation": "PASSED",
+        "valid_transaction_type_validation": "PASSED",
+        "all_five_allowed_types_validation": "PASSED",
+        "endpoint_regression": "PASSED",
+        "backend_health_check": "PASSED",
+        "prediction_response_validation": "PASSED",
+        "prediction_data_type_validation": "PASSED",
+        "probability_range_validation": "PASSED",
+        "decision_consistency_validation": "PASSED",
+        "threshold_logic_validation": "PASSED",
+        "genuine_transaction_regression": "PASSED",
+        "fraud_transaction_regression": "PASSED",
+        "combined_regression": "PASSED",
+        "frontend_fraud_integration": "PASSED",
+        "frontend_genuine_integration": "PASSED"
+    },
+    "fraud_threshold": 0.8893218011852105,
+    "original_fraud_probability": 0.9185884800226124,
+    "negative_amount_http_status": 422,
+    "positive_amount_http_status": 200,
+    "original_fraud_http_status": 200,
+    "allowed_transaction_types": [
+        "PAYMENT",
+        "TRANSFER",
+        "CASH_OUT",
+        "CASH_IN",
+        "DEBIT"
+    ]
+}
